@@ -1,0 +1,16 @@
+crop,day,height_cm
+DirtyMaize,10.0,22.0
+DirtyMaize,20.0,49.5
+DirtyMaize,30.0,95.0
+DirtyMaize,40.0,150.0
+DirtyMaize,0.0,5.0
+DirtyMaize,-5.0,2.0
+DirtyMaize,25.0,-10.0
+DirtyMaize,35.0,N/A
+DirtyMaize,,60.0
+SingularCrop,10.0,15.0
+SingularCrop,10.0,15.5
+EarlyWindowRice,5.0,17.5
+EarlyWindowRice,10.0,32.0
+EarlyWindowRice,15.0,46.2
+EarlyWindowRice,20.0,59.0
